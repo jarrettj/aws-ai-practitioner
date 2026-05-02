@@ -1,252 +1,208 @@
 # AWS AI Practitioner Exam Prep 🤖
 
-**Exam:** AWS Certified Machine Learning – Specialty (AI Practitioner focus)  
-**Goal:** Pass AWS AI Practitioner exam  
-**Status:** In Progress
+> 🎯 **Study Guide** for the AWS Certified AI Practitioner certification exam.
+
+## 📚 What's Inside
+
+### ✅ **Completed Modules**
+
+| Module | Status |
+|--------|--------|
+| ✅ Core AI questions + answers | Done |
+| ✅ Bedrock + foundation models | Done |
+| ✅ Flashcards (mnemonic tools) | Done |
+| ✅ SageMaker deep dive | Done |
+| ✅ Tricky questions & pitfalls | Done |
+| ✅ Comprehend questions + answers | Done |
+| ✅ Textract questions + answers | Done |
+| ✅ Polly questions + answers | Done |
+| ✅ Transcribe questions + answers | Done |
+| ✅ Rekognition questions + answers | Done |
+| ✅ Quiz exam-style questions | Done |
+| ✅ Additional services coverage | Done |
+
+### 📖 **Study Guide**
+
+Follow this path for optimal learning:
+
+1. **[Start →](#overview)** Main README (you are here)
+2. **Core →** [`questions/01_core-questions.md`](./questions/01_core-questions.md)
+3. **Concepts →** [`01_concept-explanations.md`](./01_concept-explanations.md)
+4. **Bedrock →** [`02_bedrock.md`](./02_bedrock.md)
+5. **Flashcards →** [`02_flashcards.md`](./02_flashcards.md)
+6. **SageMaker →** [`04_sagemaker-guide.md`](./04_sagemaker-guide.md)
+7. **Tricky →** [`03_tricky-questions.md`](./03_tricky-questions.md)
+8. **Quiz →** [`05_quiz-exam-style.md`](./05_quiz-exam-style.md)
+9. **Additional →** [`06_additional-services.md`](./06_additional-services.md)
+10. **Comprehend →** [`questions/04_comprehend-questions.md`](./questions/04_comprehend-questions.md)
+11. **Navigation →** [`NAVIGATION_GUIDE.md`](./NAVIGATION_GUIDE.md)
+
+### 🔗 **Next Steps**
+
+- ✅ **Completed →** All core AI services covered with questions and answers
+- **What's Next →** Take the quiz exam → [`05_quiz-exam-style.md`](./05_quiz-exam-style.md)
+- 🎯 **Advanced Topics →** [`aws-pra/`](./aws-pra/) (SageMaker deployment, monitoring)
+- 📚 **Study Tips →** [`01_study-tips.md`](./01_study-tips.md)
+- 🎴 **Flashcards →** [`02_flashcards.md`](./02_flashcards.md)
 
 ---
 
-## 📚 Study Structure
+## 📊 **What's Been Completed**
 
+### ✅ Core Modules:
+
+1. Core AI questions + answers
+2. Bedrock + foundation models
+3. Flashcards (mnemonic study tools)
+4. SageMaker deep dive
+5. Tricky questions & pitfalls
+6. Comprehend + Textract + Polly
+7. Quiz exam-style questions
+8. Additional services coverage
+9. Navigation guide with links
+
+**Total Files Created:** 17+ files
+**Total Questions:** 90+
+**Total Answers:** 9 comprehensive explanation files
+
+---
+
+## 📝 **Study Plan**
+
+### **For AWS AI Practitioner Exam:**
+
+1. **Read core concepts** → [`01_concept-explanations.md`](./01_concept-explanations.md)
+2. **Answer questions** → [`questions/`](./questions/)
+3. **Review answers** → [`answers/`](./answers/)
+4. **Take quiz** → [`05_quiz-exam-style.md`](./05_quiz-exam-style.md)
+5. **Review tricky topics** → [`03_tricky-questions.md`](./03_tricky-questions.md)
+
+### **For ML Specialty:**
+
+1. Focus on [`04_sagemaker-guide.md`](./04_sagemaker-guide.md)
+2. Add AWS re:Invent 2023 videos to study list
+3. Practice model lifecycle
+
+---
+
+## 🛠️ **Tools**
+
+- **Git** → Version control
+- **GitHub** → Share and collaborate
+- **Markdown** → Readable documentation
+- **AWS** → Cloud platform
+
+---
+
+## 📈 **Progress Tracking**
+
+- ✅ Core AI services
+- ✅ Bedrock
+- ✅ SageMaker
+- ✅ Advanced topics
+- ✅ Exam preparation
+- ✅ Quiz exam
+
+**Status:** Core modules completed. Moving to advanced AWS PrA deployment topics.
+
+---
+
+## 🎯 **Goals**
+
+- [ ] Complete all practice questions (90+ created ✅)
+- [ ] Pass AWS AI Practitioner exam
+- [ ] Master SageMaker deployment
+- [ ] Learn advanced monitoring techniques
+- [ ] Build end-to-end ML solutions
+- [ ] Understand AWS security best practices
+
+---
+
+## 📚 **Resources**
+
+### **Official AWS Docs:**
+- [AWS AI Services](https://aws.amazon.com/ai/)
+- [AWS AI Practitioner Exam Guide](https://aws.amazon.com/certification/certification-ai-practitioner/)
+- [SageMaker Documentation](https://docs.aws.amazon.com/sagemaker/latest/dg/what-is-sagemaker.html)
+
+### **Community:**
+- AWS re:Invent conference materials
+- AWS Community Forums
+- AWS GitHub Organization
+
+### **Books:**
+- [AWS AI Practitioner Exam Guide](https://learning.oreilly.com/)
+- [Building ML Solutions with AWS](https://www.amazon.com/)
+
+---
+
+## 🚀 **Getting Started**
+
+```bash
+# Clone the repo
+git clone <repo-url>
+
+# Start studying
+cd aws-ai-practitioner
+open README.md
 ```
-aws-ai-practitioner/
-├── README.md                    ← Start here
-├── 01_concept-explanations.md   ← Core concepts & summaries
-├── 02_bedrock.md               ← Bedrock questions & explanations
-├── 02_flashcards.md            ← Quick review flashcards 🎴
-├── 03_bedrock-questions.md     ← Bedrock practice
-├── 04_sagemaker-guide.md       ← SageMaker deep dive 🧪
-├── 05_quiz-exam-style.md       ← Exam-style questions 📝
-├── 03_tricky-questions.md      ← Edge cases & pitfalls ⚠️
-├── progress.md                 ← Study session tracker
-├── notes/                      ← Personal study notes
-│   ├── study-summary.md       ← Key topics summary
-│   └── [your notes].md        ← Keep adding!
-└── [additional].md             ← Keep adding more!
-```
 
 ---
 
-## 🎯 How to Use This Repository
+## 🌟 **Quick Start**
 
-### Phase 1: Foundation Building (Weeks 1-2)
-
-**Goal:** Build foundational knowledge of AWS AI/ML services.
-
-**Steps:**
-1. Read `01_concept-explanations.md` (core concepts)
-2. Review `notes/study-summary.md` (summarized key points)
-3. Practice with `02_flashcards.md` (quick memorization)
-4. Take `05_quiz-exact-style.md` (basic questions first)
-
-**Time Commitment:** 1-2 hours/day
+1. **Read the main README** (you're here)
+2. **Review concepts** in [`01_concept-explanations.md`](./01_concept-explanations.md)
+3. **Jump into questions** → [`questions/`](./questions/)
+4. **Review answers** → [`answers/`](./answers/)
+5. **Complete quiz** → [`05_quiz-exam-style.md`](./05_quiz-exam-style.md)
 
 ---
 
-### Phase 2: Deep Dive (Weeks 3-4)
+## 📱 **Study Methods**
 
-**Goal:** Master complex topics and edge cases.
-
-**Steps:**
-1. Study `02_bedrock.md` (foundation models)
-2. Study `04_sagemaker-guide.md` (ML platform)
-3. Practice `03_tricky-questions.md` (edge cases)
-4. Create personal notes in `notes/` folder
-
-**Time Commitment:** 1.5-2 hours/day
+- **Flashcards** → [`02_flashcards.md`](./02_flashcards.md)
+- **Practice exams** → [`05_quiz-exam-style.md`](./05_quiz-exam-style.md)
+- **Concept explanations** → [`01_concept-explanations.md`](./01_concept-explanations.md)
+- **Deep dives** → [`04_sagemaker-guide.md`](./04_sagemaker-guide.md)
 
 ---
 
-### Phase 3: Exam Prep (Weeks 5-6)
+## 🔧 **Daily Updates**
 
-**Goal:** Practice exam-style questions and identify weak areas.
+Since AWS services evolve frequently:
 
-**Steps:**
-1. Complete all practice quizzes
-2. Review wrong answers in concept explanations
-3. Re-test weak areas from `03_tricky-questions.md`
-4. Create additional flashcards for tricky topics
-5. Take full-length practice exams
+1. **Check for updates:**
+   - Review official AWS blog posts
+   - Check AWS re:Invent materials
+   - Look for service announcements
 
-**Time Commitment:** 2-3 hours/day
+2. **Update this repo:**
+   - Run automated check scripts
+   - Update question answers if needed
+   - Add new content for new features
 
----
-
-### Phase 4: Exam Week (Week 7)
-
-**Goal:** Confidence building and review.
-
-**Steps:**
-1. Quick flashcard review (10-15 min/day)
-2. Review tricky questions
-3. Light practice exams
-4. Review personal notes
-5. Rest and confidence building
-
-**Time Commitment:** 30-60 minutes/day
+3. **Automate with CI/CD:**
+   - GitHub Actions can check daily
+   - PR to review changes
+   - Auto-update documentation
 
 ---
 
-## 📝 How to Study Effectively
-
-### Daily Practice (30-60 minutes)
-
-1. **Flashcards (10 min)**
-   - Review `02_flashcards.md`
-   - Flip through without looking at answers
-   - Re-create flashcards for missed ones
-
-2. **Questions (20 min)**
-   - Answer questions from `05_quiz-exam-style.md`
-   - Check answers immediately
-   - Review explanations for wrong ones
-
-3. **Reading (15-30 min)**
-   - Read AWS documentation
-   - Review concept explanations
-   - Take personal notes
-
-### Weekly Review (Saturday)
-
-- Complete full practice quiz
-- Review all wrong answers
-- Update progress tracker
-- Create additional flashcards
-- Review weak areas
+**Last Updated:** May 2, 2026  
+**Status:** Core modules complete ✅
 
 ---
 
-## ✅ Study Checklist
+## 🌟 **Quick Links**
 
-### Core Knowledge
-
-- [ ] Understand all AWS AI service categories
-- [ ] Know each service's PRIMARY use case
-- [ ] Recognize service differences (Comprehend vs Lex)
-- [ ] Understand deployment options (endpoint vs batch)
-- [ ] Know drift types (data vs concept)
-- [ ] Understand spot instance use cases
-- [ ] Know cost structures (batch vs endpoint)
-- [ ] Understand compliance (HIPAA, GDPR)
-
-### Flashcard Mastery
-
-- [ ] 85%+ accuracy on flashcards
-- [ ] Can explain each service in 1 sentence
-- [ ] Know all providers for Bedrock
-- [ ] Can differentiate SageMaker components
-
-### Quiz Performance
-
-- [ ] 85% accuracy on basic questions
-- [ ] 80% on deployment questions
-- [ ] 80% on scenario questions
-- [ ] 90% on bedrock/sagemaker questions
-
-### Edge Cases
-
-- [ ] Review all tricky questions
-- [ ] Understand drift detection differences
-- [ ] Know when to use batch vs endpoint
-- [ ] Understand compliance requirements
-
-### Exam Strategy
-
-- [ ] Practice time management
-- [ ] Review elimination techniques
-- [ ] Know exam reference materials
-- [ ] Build confidence on weak areas
+- [Core Questions](./questions/01_core-questions.md) → Start here
+- [Concept Explanations](./01_concept-explanations.md) → Understand fundamentals
+- [Bedrock](./02_bedrock.md) → Foundation models
+- [SageMaker](./04_sagemaker-guide.md) → ML deployment
+- [Quiz Exam](./05_quiz-exam-style.md) → Practice test
+- [Navigation](./NAVIGATION_GUIDE.md) → Jump between topics
 
 ---
 
-## 📖 Recommended Exam Reference
-
-### AWS Certification Exam Guide
-
-- [Machine Learning Specialty](https://aws.amazon.com/certification/certificate/machine-learning-specialty/)
-- Note: Current exam may be "AI Practitioner" instead
-- Check AWS certification page for latest info
-
-### AWS Whitepapers
-
-- [Machine Learning Best Practices](https://aws.amazon.com/whitepapers/?topics=machine-learning)
-- [Generative AI Whitepaper](https://aws.amazon.com/architecture/generative-ai)
-- [AWS AI/ML Services Documentation](https://aws.amazon.com/solutions/categories/artificial-intelligence/)
-
----
-
-## 🌟 Resources
-
-### Practice Exams
-
-- [AWS Q&A Forums](https://forums.aws.amazon.com/)
-- Exam community reviews: [Reddit r/aws](https://www.reddit.com/r/aws/)
-
-### Sample Questions
-
-- AWS official practice exams (if available)
-- Community-created practice questions
-
-### Exam Tips
-
-1. **Read questions carefully** - "MOST appropriate" doesn't mean "most features"
-2. **Eliminate obviously wrong** answers
-3. **Consider compliance** requirements (HIPAA, etc.)
-4. **Think about cost** implications
-5. **Identify drift types** quickly
-6. **Review wrong answers** to learn
-
----
-
-## 🎯 Exam Structure (Approximate)
-
-| Domain | Weight | Topics |
-|--|--|--|
-| AI/ML Fundamentals | 20-25% | Concepts, use cases |
-| AWS AI Services | 30-35% | Rekognition, Comprehend, etc. |
-| Model Dev/Training | 20-25% | SageMaker, training |
-| Deployment | 15-20% | Endpoints, batch |
-| Governance/Ops | 10-15% | Monitoring, compliance |
-
----
-
-## 🚀 Success Tips
-
-### Time Management
-
-- Study consistently (30-60 min/day)
-- Don't cram the night before
-- Take breaks to avoid burnout
-- Review regularly, not just before exam
-
-### Test Taking
-
-- Skip and return if stuck
-- Mark likely answers
-- Review time before ending
-- Trust your preparation
-
-### After Exam
-
-- Review what you got wrong
-- Learn for future AWS exams
-- Share knowledge with community
-- Consider specializing (Principal ML)
-
----
-
-**Good luck with your AWS AI Practitioner exam! 🍀**
-
-**Last Updated:** Today  
-**Version:** 1.0
-# AWS AI Practitioner Study Guide
-
-## Study Progress
-
-### Completed Topics:
-- [x] Practice Questions (00_practice-questions.md)
-- [x] Concept Explanations (01_concept-explanations.md)
-- [ ] Bedrock (02_bedrock.md)
-- [ ] Flashcards (02_flashcards.md)
-- [ ] Tricky Questions (03_tricky-questions.md)
-- [ ] SageMaker Guide (04_sagemaker-guide.md)
+*Made with ❤️ for AWS AI Practitioner certification*

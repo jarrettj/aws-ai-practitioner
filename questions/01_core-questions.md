@@ -1,5 +1,7 @@
 # AWS AI Practitioner - Core Questions
 
+**Navigation:** See [`../NAVIGATION_GUIDE.md`](../NAVIGATION_GUIDE.md) for full interconnections.
+
 ---
 
 ## Fundamentals - AWS AI Services
@@ -7,13 +9,18 @@
 ### Question 1
 **Which AWS service would you use for natural language text classification?**
 
-A. Amazon Rekognition  
-B. Amazon Comprehend  
-C. Amazon Lex  
-D. Amazon Polly
+A. Amazon Rekognition ([Rekognition Questions](../questions/03_rekognition-questions.md))  
+B. Amazon Comprehend ([Comprehend Questions](../questions/04_comprehend-questions.md))  
+C. Amazon Lex ([Lex Questions](../aws-pra/02_lex-questions.md))  
+D. Amazon Polly ([Polly Questions](../questions/07_polly-questions.md))
 
 **Difficulty:** Easy  
 **Exam Domain:** AI Services
+**_**[↗ Next → Question 2](#question-2)**_**
+
+---
+
+> **Tip:** For full service descriptions, see [`../aws-pra/README.md`](../aws-pra/README.md)
 
 ---
 
@@ -21,9 +28,9 @@ D. Amazon Polly
 **What is the primary use case for Amazon Bedrock?**
 
 A. Training custom classification models from scratch  
-B. Accessing foundation models via API  
+B. Accessing foundation models via API ([Bedrock Questions](../questions/02_bedrock-questions.md))  
 C. Storing large-scale ML datasets  
-D. Deploying image recognition pipelines
+D. Deploying image recognition pipelines ([Rekognition Questions](../questions/03_rekognition-questions.md))
 
 **Difficulty:** Easy  
 **Exam Domain:** Foundation Models
@@ -36,19 +43,21 @@ D. Deploying image recognition pipelines
 A. Amazon Comprehend  
 B. Amazon Rekognition  
 C. Amazon SageMaker  
-D. Amazon Polly
+D. Amazon Polly ([Polly Questions](../questions/07_polly-questions.md))
 
 **Difficulty:** Easy  
 **Exam Domain:** ML Workflow
+
+> **See also:** [`../aws-pra/03_sagemaker-deploy.md`](../aws-pra/03_sagemaker-deploy.md) for deployment details.
 
 ---
 
 ### Question 4
 **Which AWS AI service is specifically designed for image and video analysis?**
 
-A. Amazon Transcribe  
-B. Amazon Rekognition  
-C. Amazon Textract  
+A. Amazon Transcribe ([Transcribe Questions](../questions/05_transcribe-questions.md))  
+B. Amazon Rekognition ([Rekognition Questions](../questions/03_rekognition-questions.md))  
+C. Amazon Textract ([Textract Questions](../questions/06_textract-questions.md))  
 D. Amazon Lex
 
 **Difficulty:** Easy  
@@ -60,50 +69,94 @@ D. Amazon Lex
 **What is Amazon Transcribe primarily used for?**
 
 A. Analyzing sentiment in customer reviews  
-B. Converting spoken language to text  
-C. Extracting text from scanned documents  
-D. Generating synthetic speech
+B. Converting spoken language to text ([Transcribe Questions](../questions/05_transcribe-questions.md))  
+C. Extracting text from scanned documents ([Textract Questions](../questions/06_textract-questions.md))  
+D. Generating synthetic speech ([Polly Questions](../questions/07_polly-questions.md))
 
-**Difficulty:** Easy  
-**Exam Domain:** Text-to-Speech & Audio
+**Difficulty:** Easy
+
+> **Related:** Comprehend ([Comprehend Questions](../questions/04_comprehend-questions.md)) for analyzing the resulting text.
 
 ---
 
-## SageMaker Deep Dive
-
 ### Question 6
-**Which SageMaker component is used to manage ML model endpoints and traffic management?**
+**A customer needs to automatically extract handwritten text from forms. Which service should they use?**
 
-A. SageMaker Notebooks  
-B. SageMaker Processing Jobs  
-C. SageMaker Endpoints  
-D. SageMaker Pipelines
+A. Amazon Polly  
+B. Amazon Textract ([Textract Questions](../questions/06_textract-questions.md))  
+C. Amazon Lex  
+D. Amazon Comprehend
 
-**Difficulty:** Medium  
-**Exam Domain:** Model Deployment
+**Difficulty:** Medium
 
 ---
 
 ### Question 7
-**What is the purpose of a SageMaker Notebooks instance?**
+**Which AWS service converts text into lifelike, ultra-realistic speech?**
 
-A. To automatically train models  
-B. To provide GPU/TPU instances for ML development  
-C. To deploy models to production  
-D. To monitor model performance
+A. Amazon Lex  
+B. Amazon Polly ([Polly Questions](../questions/07_polly-questions.md))  
+C. Amazon Transcribe  
+D. Amazon Textract
 
-**Difficulty:** Medium  
-**Exam Domain:** Development Tools
+**Difficulty:** Easy
 
 ---
 
 ### Question 8
-**Which AWS service helps you monitor model quality and data drift automatically?**
+**AWS Lambda is triggered when a new image is uploaded to S3. Which service can process the image to detect objects?**
 
-A. SageMaker Clarify  
-B. SageMaker Model Monitor  
-C. Amazon Athena  
-D. Amazon QuickSight
+A. Amazon Comprehend  
+B. Amazon Lex  
+C. Amazon Rekognition ([Rekognition Questions](../questions/03_rekognition-questions.md))  
+D. Amazon Polly
 
-**Difficulty:** Medium  
-**Exam Domain:** Model Monitoring
+**Difficulty:** Medium
+
+---
+
+## Study Notes
+
+### **Service Integration Examples**
+
+**Audio Processing Pipeline:**
+```
+Microphone → Transcribe → Comprehend → Lex → Polly → Speaker
+```
+
+**Document Processing Pipeline:**
+```
+PDF → Textract → Comprehend → Bedrock LLM → Output
+```
+
+**Customer Support Pipeline:**
+```
+Chatbot (Lex) → Comprehend (intent detection) → Bedrock (LLM answers) → Polly (voice output)
+```
+
+---
+
+### **Key Takeaways**
+
+| Service | Primary Use |
+|---------|-------------|
+| **Comprehend** | NLP, sentiment, entities |
+| **Rekognition** | Computer vision, images |
+| **Transcribe** | Speech-to-text |
+| **Polly** | Text-to-speech |
+| **Textract** | Document text extraction |
+| **Lex** | Chatbot/virtual assistants |
+| **Bedrock** | Access to foundation models |
+| **SageMaker** | ML model lifecycle |
+
+---
+
+### **Navigation Tips**
+
+- Click any link to jump to related services
+- Use `../queries/` for specific service questions
+- Use `../aws-pra/` for advanced deployment topics
+
+---
+
+*Last updated: May 2, 2026*
