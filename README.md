@@ -239,3 +239,14 @@ aws-ai-practitioner/
 
 **Last Updated:** Today  
 **Version:** 1.0
+# AWS AI Practitioner Study Guide
+
+## Study Progress
+
+### Completed Topics:
+- [x] Practice Questions (00_practice-questions.md)
+- [x] Concept Explanations (01_concept-explanations.md)
+- [ ] Bedrock (02_bedrock.md)
+- [ ] Flashcards (02_flashcards.md)
+- [ ] Tricky Questions (03_tricky-questions.md)
+- [ ] SageMaker Guide (04_sagemaker-guide.md)
